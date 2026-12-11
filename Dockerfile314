@@ -1,11 +1,11 @@
-FROM dhi.io/python:3.14.10-dev AS build
+FROM dhi.io/python:3.14.11-dev AS build
 
 COPY requirements.txt .
 
 RUN pip install --user --upgrade pip && \
     pip install --user -r requirements.txt
 
-FROM dhi.io/python:3.14.10@sha256:75a3b02152589b901de2ac17af87e0518eed436d27c0211ab86876a31d8c4661
+FROM dhi.io/python:3.14.11@sha256:753c5a4bd29e9f810a62ece999660d09c1a92c8b2854a13eb646bfb89f8b58a0
 
 LABEL org.opencontainers.image.authors="Jack Stockley <jack@jstockley.com>"
 LABEL org.opencontainers.image.url="https://github.com/jnstockley/poetry"
