@@ -5,7 +5,7 @@ COPY requirements.txt .
 RUN pip install --user --upgrade pip && \
     pip install --user -r requirements.txt
 
-FROM dhi.io/python:3.10.22@sha256:88c0cddf5d4fbaddb1c9112a3805809992a2ed53be2eb28d7b43e3e7719a346b
+FROM dhi.io/python:3.10.22@sha256:660888bc67256f6d152c7fc262540adb882d69e5613aa257ff2364cd47311121
 
 LABEL org.opencontainers.image.authors="Jack Stockley <jack@jstockley.com>"
 LABEL org.opencontainers.image.url="https://github.com/jnstockley/poetry"
