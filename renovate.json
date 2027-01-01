@@ -1,7 +1,8 @@
 {
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
-    "config:recommended",
-    "abandonments:recommended"
+    "github>jnstockley/devops//renovate/default",
+    "github>jnstockley/devops//renovate/actions"
   ],
   "baseBranchPatterns": [
     "main"
