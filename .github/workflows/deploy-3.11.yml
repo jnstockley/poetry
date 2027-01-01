@@ -112,11 +112,9 @@ jobs:
 
       - name: Build Docker image
         id: build
-        uses: docker/build-push-action@v7
+        uses: jnstockley/devops/.github/actions/build-docker-image@8954a1b56fe8a44a8b78ed2079450dc499f54659
         with:
-          context: .
           file: Dockerfile311
-          platforms: linux/amd64,linux/arm64
           push: true
           labels: |
             org.opencontainers.image.created=${{ env.RFC3339_DATETIME }}
